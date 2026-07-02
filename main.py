@@ -53,7 +53,12 @@ def has_jxqz(word):
     return any(c in word for c in 'JXQZ')
 
 def has_scoring_tile(word):
-    return any(c in word for c in 'JXQZCHMPY')
+    # I'm not sure exactly which tiles Will considers scoring tiles.
+    # Relevant info:
+    # - In other videos, he calls JXQZS the power tiles, CHMPY the hybrid tiles, and BFVWK the heavy
+    #   tiles.
+    # I'll just use the criterion "tiles worth 4 or more points."
+    return any(c in word for c in 'FHVWYKJXQZ')
 
 def count_vowels(word):
     return sum(1 for c in word if c in 'AEIOU')
