@@ -1,5 +1,7 @@
 ![](./will-anderson-tier-list.png)
 
+From Will Anderson's [video on learning words for Scrabble](https://www.youtube.com/watch?v=HSh-6GWxqws)
+
 ```
 Tier 1: 107
   2 letter words              107
